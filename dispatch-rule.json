@@ -1,0 +1,1 @@
+{"dispatch_rule":{"name":"jennifer-inbound","room_config":{"agents":[{"agentName":"jennifer"}]},"rule":{"dispatchRuleIndividual":{"roomPrefix":"call-"}}}}
